@@ -1,0 +1,7 @@
+Metric,Value
+Raw rows,8084
+Invalid dates after parsing,4859
+Invalid totals after parsing,0
+Rows after weekly resampling,8084
+Missing weeks inserted,4859
+Rows in feature dataset,6794
